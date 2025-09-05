@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Phoolkumariii 🌸</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: #fff0f6;
+      color: #333;
+      overflow-x: hidden;
+      text-align: center;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 40px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    h1, h2 {
+      color: #ff1e4d;
+    }
+
+    button {
+      padding: 12px 24px;
+      font-size: 1rem;
+      background: #ff1e4d;
+      color: #fff;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: 0.3s;
+    }
+    button:hover { background: #ff4d6d; }
+
+    /* Floating Emojis */
+    .float {
+      position: absolute;
+      bottom: -30px;
+      font-size: 22px;
+      animation: floatEmojis 6s linear infinite;
+    }
+    @keyframes floatEmojis {
+      0% { transform: translateY(0) scale(1); opacity: 1; }
+      100% { transform: translateY(-120vh) scale(1.5); opacity: 0; }
+    }
+
+    /* Letter with Wax Seal */
+    .envelope {
+      position: relative;
+      width: 320px;
+      height: 220px;
+      background: #ffdeeb;
+      border: 2px solid #d6336c;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      cursor: pointer;
+    }
+    .wax {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%,-50%);
+      width: 80px;
+      height: 80px;
+      background: #ff1e4d;
+      border-radius: 50%;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      font-size: 24px;
+      font-weight: bold;
+      transition: transform 0.6s ease, opacity 0.6s ease;
+      z-index: 10;
+    }
+    .wax.break { transform: scale(3); opacity: 0; }
+    .letter-container {
+      display: none;
+      padding: 20px;
+      font-size: 1rem;
+      text-align: left;
+      white-space: pre-line;
+      line-height: 1.6;
+      color: #333;
+      background: #fff;
+      height: 100%;
+      overflow-y: auto;
+    }
+
+    /* Secret Message Animations */
+    #hiddenMessage {
+      display: none;
+      font-size: 1.4rem;
+      color: #ff1e4d;
+      margin-top: 20px;
+      animation: glow 1.5s infinite alternate;
+      position: relative;
+    }
+    @keyframes glow {
+      from { text-shadow: 0 0 5px #ff99b6, 0 0 10px #ff4d6d; }
+      to   { text-shadow: 0 0 15px #ff1e4d, 0 0 25px #ff99b6; }
+    }
+    .spark {
+      position: absolute;
+      font-size: 20px;
+      animation: sparkle 1s forwards;
+    }
+    @keyframes sparkle {
+      0% { transform: scale(0.5); opacity: 1; }
+      100% { transform: translateY(-50px) scale(1.5); opacity: 0; }
+    }
+
+    /* Finale */
+    #fireworks {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+    .flash {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: white;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* Popup */
+    #popup {
+      display: none;
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%,-50%) scale(0.5);
+      background: #fff;
+      padding: 30px 40px;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+      font-size: 1.5rem;
+      color: #ff1e4d;
+      font-weight: bold;
+      animation: popIn 0.8s forwards;
+      z-index: 1000;
+    }
+    @keyframes popIn {
+      0% { transform: translate(-50%,-50%) scale(0.5); opacity: 0; }
+      60% { transform: translate(-50%,-50%) scale(1.2); opacity: 1; }
+      100% { transform: translate(-50%,-50%) scale(1); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Welcome -->
+  <section id="welcome">
+    <h1>Hi My Phoolkumariii 🌸</h1>
+    <p>Ready for a little journey of love? 💕</p>
+    <button onclick="next('letter')">Open</button>
+  </section>
+
+  <!-- Love Letter with Wax Seal -->
+  <section id="letter" style="display:none;">
+    <h2>A Letter for You 💌</h2>
+    <div class="envelope" onclick="openLetter()">
+      <div class="wax" id="wax">💖</div>
+      <div class="letter-container" id="letterContent">
+My Dearest Phoolkumariii🌸
+
+From the moment you came into my life, everything started to feel brighter and more meaningful✨. You are the smile that lights up my mornings and the calm that soothes my nights. With you, even the simplest moments turn into the most beautiful memories.🥰
+
+Phoolkumariiii, you are like a delicate flower—soft, pure, and full of magic🪄. Tum meri life ka sabse khoobsurat hissa ho, and no matter what, I want you to always feel how deeply I care for you and cherish youu💗🧿.
+
+I promise to stand by you, through your laughter and through your tears. You’re not just my girlfriend, you are my safe place, my happiness, my “Forever wala love” 💖
+
+Every time I think of you, I find myself smiling and blushing.......🤭. It's someting very very special to me just like you areee....✨
+And at the end, I want you to know That....
+I loveeeee youuuu soooo much❤️❤️❤️❤️
+
+Always and forever yours,
+Gugu✨💕
+
+
+
+      </div>
+    </div>
+    <button onclick="next('secret')">Next ➡️</button>
+  </section>
+
+  <!-- Secret Message -->
+  <section id="secret" style="display:none;">
+    <h2>Secret Message 🔒</h2>
+    <p>Click the button to reveal!</p>
+    <button onclick="revealMessage()">Reveal 💖</button>
+    <p id="hiddenMessage">You’re the best part of my today and every tomorrow 🌸✨
+    I love you, love youu, love youuu..... till infinity♾️</p>
+    <button onclick="next('finale')">Next ➡️</button>
+  </section>
+
+  <!-- Finale -->
+  <section id="finale" style="display:none;">
+    <h2>Forever Yours 💍</h2>
+    <p>This love is endless, just like us ✨</p>
+    <button onclick="playFinale()">Play Surprise 🎆</button>
+    <canvas id="fireworks"></canvas>
+    <div class="flash" id="flash"></div>
+    <div id="popup">I Loveeee Youuu❤️ Phoolkumariiii🌸</div>
+    <audio id="fireworksSound" src="https://www.soundjay.com/misc/sounds/fireworks-1.mp3"></audio>
+    <button onclick="location.reload()">Replay 🔄</button>
+  </section>
+
+  <script>
+    // Section switch
+    function next(id) {
+      document.querySelectorAll("section").forEach(s => s.style.display = "none");
+      document.getElementById(id).style.display = "flex";
+
+      if (id === "welcome") spawnEmojis("welcome");
+      if (id === "letter") spawnEmojis("letter");
+    }
+
+    // Floating Emojis
+    const emojis = ["❤️","✨","💗","💕","💝"];
+    function spawnEmojis(sectionId) {
+      const section = document.getElementById(sectionId);
+      setInterval(() => {
+        const el = document.createElement("div");
+        el.classList.add("float");
+        el.innerHTML = emojis[Math.floor(Math.random()*emojis.length)];
+        el.style.left = Math.random() * 100 + "vw";
+        el.style.animationDuration = (4 + Math.random()*3) + "s";
+        section.appendChild(el);
+        setTimeout(() => el.remove(), 7000);
+      }, 600);
+    }
+    spawnEmojis("welcome");
+
+    // Wax Seal Opening
+    function openLetter() {
+      const wax = document.getElementById("wax");
+      const letter = document.getElementById("letterContent");
+      wax.classList.add("break");
+      setTimeout(() => {
+        wax.style.display = "none";
+        letter.style.display = "block";
+      }, 600);
+    }
+
+    // Secret Message
+    function revealMessage() {
+      const msg = document.getElementById("hiddenMessage");
+      msg.style.display = "block";
+      for(let i=0;i<15;i++){
+        const spark = document.createElement("div");
+        spark.className = "spark";
+        spark.innerHTML = "✨";
+        spark.style.left = (msg.offsetLeft + Math.random()*200-100) + "px";
+        spark.style.top = (msg.offsetTop - 20) + "px";
+        msg.parentElement.appendChild(spark);
+        setTimeout(()=>spark.remove(),1000);
+      }
+    }
+
+    // Finale Celebration
+    function playFinale() {
+      launchFireworks();
+      spawnEmojis("finale");
+
+      // Play fireworks sound
+      const sound = document.getElementById("fireworksSound");
+      sound.play();
+
+      // Show popup
+      const popup = document.getElementById("popup");
+      popup.style.display = "block";
+      setTimeout(()=>popup.style.display="none", 4000);
+    }
+
+    // Fireworks
+    function launchFireworks() {
+      const canvas = document.getElementById('fireworks');
+      const ctx = canvas.getContext('2d');
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      let particles = [];
+
+      function random(min, max) { return Math.random() * (max - min) + min; }
+
+      function Particle(x, y, color) {
+        this.x = x; this.y = y;
+        this.radius = random(2,4);
+        this.color = color;
+        this.speedX = random(-4,4);
+        this.speedY = random(-4,4);
+        this.life = 100;
+      }
+      Particle.prototype.update = function() {
+        this.x += this.speedX;
+        this.y += this.speedY;
+        this.life--;
+      }
+      Particle.prototype.draw = function() {
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.radius, 0, Math.PI*2);
+        ctx.fillStyle = this.color;
+        ctx.fill();
+      }
+
+      function createExplosion(x, y) {
+        const colors = ["#ff1e4d","#ffde59","#4dffb8","#59a6ff","#ff80bf"];
+        const color = colors[Math.floor(Math.random()*colors.length)];
+        for(let i=0;i<70;i++) {
+          particles.push(new Particle(x,y,color));
+        }
+        flashScreen();
+      }
+
+      function flashScreen() {
+        const flash = document.getElementById("flash");
+        flash.style.opacity = "0.8";
+        setTimeout(()=>flash.style.opacity="0",150);
+      }
+
+      setInterval(()=>{
+        createExplosion(random(100,canvas.width-100), random(100,canvas.height-100));
+      }, 2000);
+
+      function animate() {
+        ctx.fillStyle = "rgba(0,0,0,0.2)";
+        ctx.fillRect(0,0,canvas.width,canvas.height);
+        particles.forEach((p,i) => {
+          p.update();
+          p.draw();
+          if(p.life <= 0) particles.splice(i,1);
+        });
+        requestAnimationFrame(animate);
+      }
+      animate();
+    }
+  </script>
+</body>
+</html>
